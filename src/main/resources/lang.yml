@@ -1,0 +1,166 @@
+# ==========================================================================
+# TURONCRAFT NEW YEAR — RASMIY TIL FAYLI (lang.yml)
+# Standart til: O‘zbekcha (Lotin alifbosi) | Default language: Uzbek (Latin)
+# Rang kodlari uchun § yoki & belgisidan foydalanishingiz mumkin.
+# ==========================================================================
+
+language: "uz_latn"
+server-brand: "TURONCRAFT"
+
+prefix: '§b§lTURONCRAFT §8» §r'
+plugin-name: '§b§lTuronCraft §fYangi Yil'
+chat-broadcast-header: '§b§m----------§r §6★ TURONCRAFT YANGI YIL ★ §b§m----------'
+chat-broadcast-footer: '§b§m------------------------------------------------'
+join:
+  message: '§b§lTURONCRAFT §8» §fXush kelibsiz! Yangi yil mo‘jizalari sizni kutmoqda!'
+  broadcast: '§a[+] §b{player} §fTuronCraft Yangi yil olamiga qo‘shildi! §e❄'
+  title: '§b§lTURONCRAFT'
+  subtitle: '§e❄ §fYangi yilingiz muborak, §b{player}§f! §e❄'
+leave:
+  broadcast: '§c[-] §7{player} §fserverni tark etdi. Tez orada ko‘rishguncha!'
+event:
+  started: '§6§lYANGI YIL EVENTI! §fTadbir boshlandi! Barchangizni kutamiz!'
+  ended: '§b§lTURONCRAFT §8» §eYangi yil tadbiri yakunlandi! Ishtirokingiz uchun rahmat!'
+  gift-rain: '§d§lMO‘JIZA! §fMarkaziy maydonda osmondan §eYangi yil sovg‘alari §fyog‘ilmoqda!'
+snow:
+  started: '§b❄ §fServerda qor yog‘ishi boshlandi!'
+  stopped: '§b❄ §7Qor yog‘ishi tindi, osmon ochildi.'
+countdown:
+  chat: '§e§lTURONCRAFT §8» §fYangi yilga §c{time} §fqoldi!'
+  bossbar: '§b❄ §lTURONCRAFT §8| §fYangi yilgacha: §e{time} §b❄'
+  actionbar: '§6✦ §fBayram boshlanishiga §c{time} §fqoldi §6✦'
+  midnight-title: '§6§lYANGI YILINGIZ MUBORAK!'
+  midnight-subtitle: '§bTuronCraft §fjamoasi sizga baxt va omad tilaydi! §e★'
+  midnight-broadcast: '§6§l★ YANGI YIL MUBORAK! ★ §fTuronCraft oilasi bilan yangi yilga qadam qo‘ydingiz! Barcha o‘yinchilarga bayram sovg‘asi berildi!'
+time:
+  days: 'kun'
+  hours: 'soat'
+  minutes: 'daqiqa'
+  seconds: 'soniya'
+gift:
+  opened: '§a§lTABRIKLAYMIZ! §fSiz Yangi yil sovg‘asini ochdingiz!'
+  item-name: '§c§l✦ Yangi Yil Sovg‘asi ✦'
+  item-lore:
+    - '§7TuronCraft bayram tuhfasi!'
+    - '§fIchida qimmatbaho mukofotlar yashiringan.'
+    - ''
+    - '§e» Ochish uchun o‘ng tugmani bosing!'
+  received: '§b§lTURONCRAFT §8» §fSizga §e{amount} dona §cYangi yil sovg‘asi §fberildi!'
+  found-under-tree: '§a★ §fSiz Yangi yil archasi ostidan yashirin sovg‘a topib oldingiz!'
+reward:
+  notification: '§6★ MUKOFOT! §fSizga §a{reward} §ftaqdim etildi!'
+  coins: '§e+{amount} Turon tangasi'
+  snowflake-token: '§b§l❄ Sehrli Qor Parchasi'
+santa:
+  greeting: '§cQorbobo §8» §fSalom, aziz o‘yinchi! Yangi yilingiz muborak!'
+  dialogue-lines:
+    - '§cQorbobo §8» §fHo-ho-ho! TuronCraft o‘yinchilari bu yil juda faol bo‘lishdi!'
+    - '§cQorbobo §8» §fAgar bayram vazifalarini bajarsangiz, maxsus sovg‘alarga ega bo‘lasiz.'
+    - '§cQorbobo §8» §fQor parchalarini yig‘ing va meni yana ziyorat qiling!'
+  gift-given: '§cQorbobo §8» §fMana sening kunlik Yangi yil sovg‘ang, §e{player}§f! Yaxshi kunlarda ishlat!'
+  already-claimed: '§cQorbobo §8» §fBugungi sovg‘angni olib bo‘lgansan! Ertaga yana kel, kutaman!'
+npc:
+  snow-maiden: '§bQorqiz §8» §fBayramingiz fayzli o‘tsin! Archa atrofidagi qor parchalarini to‘plashni unutmang!'
+  elf-helper: '§aUsta Elf §8» §fSovg‘a ustaxonamiz tinimsiz ishlamoqda! Qor parchalaringizni noyob buyumlarga almashtiring.'
+hologram:
+  santa:
+    - '§c§l★ QORBOBO ★'
+    - '§eTURONCRAFT BAYRAM ELCHISI'
+    - '§fSovg‘a va vazifalar uchun'
+    - '§a» Ustiga bosing! «'
+  tree:
+    - '§a§l🎄 TURONCRAFT ARCHASI 🎄'
+    - '§fYangi yilgacha: §e{time}'
+    - '§b❄ Har soatda sovg‘alar paydo bo‘ladi!'
+  gift-drop:
+    - '§c§l🎁 YANGI YIL SOVG‘ASI'
+    - '§fOlish uchun yaqin keling!'
+gui:
+  main-title: '§b§lTURONCRAFT §8| §cYangi Yil Menyusi'
+  quests-title: '§6§lTURONCRAFT §8| §eBayram Vazifalari'
+  shop-title: '§a§lTURONCRAFT §8| §fSovg‘a Almashish'
+  boss-title: '§c§lTURONCRAFT §8| §bAyoz Sarkardasi'
+  item-santa-name: '§c§l❄ Kunlik Qorbobo Sovg‘asi'
+  item-santa-lore:
+    - '§7Har 24 soatda bir marta Qorbobodan'
+    - '§7maxsus Yangi yil sovg‘asini oling.'
+    - ''
+    - '§fHolat: §aOlish mumkin!'
+    - '§e» Olish uchun bosing'
+  item-quests-name: '§6§l★ Bayram Vazifalari'
+  item-quests-lore:
+    - '§7Qiziqarli Yangi yil topshiriqlarini bajaring'
+    - '§7va §bSehrli Qor Parchalari§7ga ega bo‘ling.'
+    - ''
+    - '§fBajarilgan: §e{completed}§7/§e{total}'
+    - '§e» Ochish uchun bosing'
+  item-shop-name: '§a§l🎁 Sovg‘alar Ustaxonasi'
+  item-shop-lore:
+    - '§7To‘plangan qor parchalaringizni'
+    - '§7noyob qurollar va bayram sovg‘alariga almashtiring.'
+    - ''
+    - '§fBalansingiz: §b{tokens} ❄'
+    - '§e» Do‘konga kirish'
+  item-boss-name: '§b§l⚔ Qor Shahzodasi (Boss)'
+  item-boss-lore:
+    - '§7Har 2 soatda Muz Arenasida'
+    - '§7kuchli Qor Shahzodasi paydo bo‘ladi!'
+    - ''
+    - '§fKeyingi chiqish: §e{time}'
+    - '§e» Batafsil ko‘rish'
+  item-countdown-name: '§e§l🕒 Yangi Yilga Qolgan Vaqt'
+  item-countdown-lore:
+    - '§7TuronCraft serverida katta bayramga'
+    - '§7qadar qolgan aniq vaqt:'
+    - ''
+    - '§c» {time}'
+  close-button: '§c✖ Menyuni yopish'
+  back-button: '§7« Orqaga qaytish'
+boss:
+  prince-name: '§b§l❄ QOR SHAHZODASI ❄'
+  prince-description: 'Muz qirolligining hukmdori. Qor bo‘ronini chaqiradi va o‘yinchilarni muzlatadi.'
+  frost-giant-name: '§c§l⚔ AYOZ DEV ⚔'
+  frost-giant-description: 'Qorboboning sovg‘a karvonini o‘g‘irlagan ulkan muz mahluqi.'
+  spawn-broadcast: '§c§lXAVF! §b{boss} §fMuz maydonida paydo bo‘ldi! Uni yengib, qimmatbaho sovg‘alarni qo‘lga kiriting!'
+  ability-blizzard: '§b{boss} §8» §fMuz bo‘ronimdan omon qola olmaysiz!'
+  defeat-broadcast: '§a§lG‘ALABA! §b{boss} §fjasur §e{player} §ftomonidan mag‘lub etildi! Barcha qatnashchilarga mukofot berildi!'
+  bossbar: '{boss} §8| §cJon: §f{hp}/{max_hp}'
+quest:
+  snowflakes:
+    name: '§b❄ Qor Parchalarini To‘plash'
+    desc: 'Qor yog‘ayotgan hududlardan 25 dona Sehrli Qor Parchasini yig‘ib, Qorboboga topshiring.'
+  snowman:
+    name: '§f☃ Bayram Qor Odami'
+    desc: 'O‘z qo‘lingiz bilan 3 ta Qor odam yasang va bayram ruhini ulashing.'
+  boss:
+    name: '§c⚔ Muz Hukmdoriga Qarshi'
+    desc: 'Qor Shahzodasi bilan jangda qatnashing va unga kamida 150 zarar yetkazing.'
+  gifts:
+    name: '§6🎁 Sovg‘a Izlovchi'
+    desc: 'Server bo‘ylab yashirilgan 5 ta Yangi yil sovg‘asini toping va oching.'
+  completed: '§a§lVAZIFA BAJARILDI! §fSiz §e"{quest}" §fvazifasini muvaffaqiyatli yakunladingiz!'
+command:
+  reload: '§b§lTURONCRAFT §8» §aSozlamalar va til fayli (lang.yml) muvaffaqiyatli qayta yuklandi!'
+  snow-toggled: '§b§lTURONCRAFT §8» §fQor yog‘ishi holati o‘zgartirildi: §e{state}'
+  state-enabled: '§aYoqilgan'
+  state-disabled: '§cO‘chirilgan'
+help:
+  lines:
+    - '§b§m---------§r §6★ TURONCRAFT YANGI YIL YORDAMI ★ §b§m---------'
+    - '§e/yangiyil §8- §fAsosiy Yangi yil menyusini ochish'
+    - '§e/qorbobo §8- §fQorbobo bilan suhbat va kunlik sovg‘a'
+    - '§e/sovga §8- §fQo‘ldagi Yangi yil sovg‘asini ochish'
+    - '§e/vazifalar §8- §fBayram vazifalari ro‘yxatini ko‘rish'
+    - '§e/yytadbir boshlash §8- §fYangi yil tadbirini boshlash §7(Admin)'
+    - '§e/yytadbir qor §8- §fQor yog‘ishini yoqish/o‘chirish §7(Admin)'
+    - '§e/yytadbir boss §8- §fQor Shahzodasini chaqirish §7(Admin)'
+    - '§e/yytadbir qaytayuklash §8- §flang.yml faylini yangilash §7(Admin)'
+    - '§b§m--------------------------------------------------'
+error:
+  no-permission: '§c§lXATOLIK! §fSizda bu buyruqdan foydalanish uchun ruxsat yo‘q!'
+  player-only: '§c§lXATOLIK! §fBu buyruqni faqat o‘yin ichidagi o‘yinchilar ishlata oladi!'
+  inventory-full: '§c§lDIQQAT! §fSumkangizda bo‘sh joy yo‘q! Sovg‘ani olish uchun joy bo‘shating.'
+  cooldown: '§c§lSHOSHILMANG! §fQayta urinish uchun yana §e{time} §fkuting.'
+  player-not-found: '§c§lXATOLIK! §e{player} §fnomli o‘yinchi hozir serverda emas!'
+  unknown-command: '§c§lXATOLIK! §fNoma’lum buyruq. Yordam uchun §e/yangiyil yordam §fyozing.'
+  not-enough-tokens: '§c§lXATOLIK! §fBu buyum uchun sizda yetarli Sehrli Qor Parchasi yo‘q! Kerak: §b{cost} ❄'

@@ -1,0 +1,36 @@
+name: TuronCraftNewYear
+version: '1.0.0'
+main: uz.turoncraft.newyear.TuronCraftNewYear
+api-version: '1.21'
+authors: [TuronCraft Dev Team]
+description: TuronCraft serveri uchun rasmiy Yangi yil plagini (Java 21, O‘zbekcha).
+
+commands:
+  yangiyil:
+    description: TuronCraft Yangi yil asosiy menyusi va yordam
+    aliases: [yy, turoncraft, newyear]
+    usage: /yangiyil [yordam|menyu]
+  qorbobo:
+    description: Qorbobo bilan suhbatlashish va kunlik sovg‘a olish
+    aliases: [santa]
+    usage: /qorbobo
+  sovga:
+    description: Qo‘ldagi Yangi yil sovg‘asini ochish
+    aliases: [gift]
+    usage: /sovga
+  vazifalar:
+    description: Bayram vazifalari menyusini ochish
+    aliases: [quests]
+    usage: /vazifalar
+  yytadbir:
+    description: Yangi yil tadbirlarini boshqarish (Admin)
+    permission: turoncraft.newyear.admin
+    usage: /yytadbir <boshlash|tugatish|qor|boss|sovga|qaytayuklash>
+
+permissions:
+  turoncraft.newyear.use:
+    description: Asosiy Yangi yil funksiyalaridan foydalanish
+    default: true
+  turoncraft.newyear.admin:
+    description: Tadbir, boss, qor va til faylini boshqarish ruxsati
+    default: op

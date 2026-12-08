@@ -1,0 +1,55 @@
+# ==========================================================================
+# TURONCRAFT NEW YEAR — ASOSIY SOZLAMALAR (config.yml)
+# ==========================================================================
+
+server-name: "TURONCRAFT"
+default-language: "uz_latn"
+
+countdown:
+  enabled: true
+  # ISO-8601 target New Year timestamp (Tashkent UTC+5)
+  target-datetime: "2027-01-01T00:00:00+05:00"
+  show-bossbar: true
+  show-actionbar: true
+  broadcast-intervals-seconds: [3600, 1800, 600, 300, 60, 10, 5, 4, 3, 2, 1]
+
+snowfall:
+  enabled-by-default: true
+  particle-radius: 20
+  particles-per-tick: 36
+  tick-interval: 4
+
+santa:
+  daily-cooldown-hours: 24
+  npc-name-key: "santa.greeting"
+  spawn-location:
+    world: "world"
+    x: 0.5
+    y: 65.0
+    z: 12.5
+
+boss:
+  auto-spawn-enabled: true
+  spawn-interval-minutes: 120
+  max-health: 500.0
+  arena-location:
+    world: "world"
+    x: 45.5
+    y: 65.0
+    z: -30.5
+
+gifts:
+  firework-on-open: true
+  rewards:
+    - command: "give {player} diamond 5"
+      display-uz: "5 dona Olmos"
+      chance: 35
+    - command: "give {player} emerald 8"
+      display-uz: "8 dona Zumrad"
+      chance: 30
+    - command: "give {player} enchanted_golden_apple 1"
+      display-uz: "1 dona Sehrli Oltin Olma"
+      chance: 15
+    - command: "eco give {player} 1500"
+      display-uz: "1 500 Turon tangasi"
+      chance: 20
